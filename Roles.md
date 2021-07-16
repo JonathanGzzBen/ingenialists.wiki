@@ -12,14 +12,14 @@ Administrators can:
 
 - Publish Articles
 - Change role of other users
-- Create and edit Categories
+- Create, edit and remove Categories
 
 ## Writer
 
 Writers can:
 
 - Publish Articles
-- Modify their own Articles
+- Modify and delete their own Articles
 
 ## Reader
 
