@@ -25,11 +25,7 @@ Writers can:
 
 Readers can:
 
-- Comment on Articles
-- Modify their comments
-- "Like" comments
-- Bookmark Article
-- "Like" an Article
+- Read Articles
 
 ## Unauthenticated User
 
