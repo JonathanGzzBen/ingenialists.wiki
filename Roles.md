@@ -27,6 +27,7 @@ Readers can:
 
 - Comment on Articles
 - Modify their comments
+- "Like" comments
 - Bookmark Article
 - "Like" an Article
 
