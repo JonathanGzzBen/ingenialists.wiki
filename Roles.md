@@ -12,6 +12,7 @@ Administrators can:
 
 - Publish Articles
 - Change role of other users
+- Create and edit Categories
 
 ## Writer
 
